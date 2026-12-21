@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# The Python rule for lib/ would otherwise hide frontend source
+!frontend/src/lib/
